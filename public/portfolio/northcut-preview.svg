@@ -1,0 +1,35 @@
+<svg width="1200" height="780" viewBox="0 0 1200 780" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="780" rx="44" fill="#05070D"/>
+  <rect x="42" y="42" width="1116" height="696" rx="34" fill="url(#paint0_radial)"/>
+  <rect x="76" y="76" width="1048" height="628" rx="28" fill="#07111F" stroke="#1E3A5F"/>
+  <rect x="76" y="76" width="1048" height="72" rx="28" fill="#0B1628"/>
+  <circle cx="118" cy="112" r="10" fill="#38BDF8"/>
+  <circle cx="150" cy="112" r="10" fill="#A7F3FF" fill-opacity="0.72"/>
+  <circle cx="182" cy="112" r="10" fill="#475569"/>
+  <rect x="855" y="99" width="204" height="26" rx="13" fill="#0EA5E9" fill-opacity="0.18" stroke="#38BDF8" stroke-opacity="0.35"/>
+  <rect x="118" y="198" width="130" height="24" rx="12" fill="#38BDF8" fill-opacity="0.82"/>
+  <rect x="118" y="256" width="468" height="32" rx="16" fill="white" fill-opacity="0.92"/>
+  <rect x="118" y="306" width="396" height="32" rx="16" fill="white" fill-opacity="0.74"/>
+  <rect x="118" y="374" width="438" height="16" rx="8" fill="#8DA2BD" fill-opacity="0.66"/>
+  <rect x="118" y="406" width="356" height="16" rx="8" fill="#8DA2BD" fill-opacity="0.42"/>
+  <rect x="118" y="470" width="178" height="52" rx="26" fill="#EAFBFF"/>
+  <rect x="318" y="470" width="142" height="52" rx="26" fill="#0B1628" stroke="#334155"/>
+  <rect x="704" y="196" width="306" height="392" rx="30" fill="#0B1628" stroke="#164E63"/>
+  <rect x="736" y="228" width="168" height="18" rx="9" fill="#38BDF8"/>
+  <rect x="736" y="276" width="226" height="16" rx="8" fill="white" fill-opacity="0.72"/>
+  <rect x="736" y="310" width="194" height="16" rx="8" fill="white" fill-opacity="0.38"/>
+  <rect x="736" y="374" width="86" height="86" rx="22" fill="#38BDF8" fill-opacity="0.17" stroke="#38BDF8" stroke-opacity="0.3"/>
+  <rect x="846" y="374" width="86" height="86" rx="22" fill="#38BDF8" fill-opacity="0.11" stroke="#38BDF8" stroke-opacity="0.22"/>
+  <rect x="736" y="488" width="226" height="18" rx="9" fill="#8DA2BD" fill-opacity="0.46"/>
+  <rect x="736" y="526" width="164" height="18" rx="9" fill="#8DA2BD" fill-opacity="0.28"/>
+  <rect x="118" y="610" width="234" height="42" rx="21" fill="#0B1628" stroke="#1E3A5F"/>
+  <rect x="382" y="610" width="234" height="42" rx="21" fill="#0B1628" stroke="#1E3A5F"/>
+  <rect x="646" y="610" width="234" height="42" rx="21" fill="#0B1628" stroke="#1E3A5F"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(226 128) rotate(36.2695) scale(970.319 677.089)">
+      <stop stop-color="#0EA5E9" stop-opacity="0.38"/>
+      <stop offset="0.46" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#020617"/>
+    </radialGradient>
+  </defs>
+</svg>
